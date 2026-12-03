@@ -7,7 +7,6 @@ This repository contains exercises, code snippets, and solutions based on the bo
 </p>
 
 
-
 ### Key Topics:
 - [ ] Basic CRUD Operations
 - [ ] Data Modeling
