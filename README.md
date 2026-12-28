@@ -6,7 +6,6 @@ This repository contains exercises, code snippets, and solutions based on the bo
   <img src="mongodb-in-action.png" alt="MongoDb IN ACTION" width="300">
 </p>
 
-
 ### Key Topics:
 - [ ] Basic CRUD Operations
 - [ ] Data Modeling
